@@ -48,7 +48,7 @@ namespace WpfSystemprogramming3
                     else
                         Thread.CurrentThread.Priority = ThreadPriority.Normal;
 
-                    Dispatcher.Invoke(() => txtCurrentPriority.Text = $"Текущий приоритет: {Thread.CurrentThread.Priority}");
+                    Dispatcher.Invoke(() => TextCurrentPriority.Text = $"Текущий приоритет: {Thread.CurrentThread.Priority}");
                 }
             });
             highPriorityThread.Start();
@@ -59,11 +59,11 @@ namespace WpfSystemprogramming3
             {
                 try
                 {
-                    txtDebugInfo.Text = "Обновляю UI напрямую.";
+                    TextDebugInfo.Text = "Обновляю UI напрямую.";
                 }
                 catch (InvalidOperationException ex)
                 {
-                    Dispatcher.Invoke(() => txtDebugInfo.Text = $"Ошибка: {ex.Message}");
+                    Dispatcher.Invoke(() => TextDebugInfo.Text = $"Ошибка: {ex.Message}");
                 }
             });
 

@@ -12,8 +12,8 @@
             <Button Content="Запустить поток с высоким приоритетом" Click="StartHighPriorityThread_Click" Margin="5"/>
             <Button Content="Обновить UI без Dispatcher" Click="TryUpdateWithoutDispatcher_Click" Margin="5"/>
             <ProgressBar x:Name="ProgressBarProgress" Minimum="0" Maximum="100" Margin="5"/>
-            <TextBlock x:Name="txtCurrentPriority" FontWeight="Bold" Margin="5"/>
-            <TextBlock x:Name="txtDebugInfo" FontSize="12" Margin="5"/>
+            <TextBlock x:Name="TextCurrentPriority" FontWeight="Bold" Margin="5"/>
+            <TextBlock x:Name="TextDebugInfo" FontSize="12" Margin="5"/>
         </StackPanel>
     </Grid>
 </Window>
