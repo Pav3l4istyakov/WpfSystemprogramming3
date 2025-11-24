@@ -1,0 +1,19 @@
+﻿<Window x:Class="WpfSystemprogramming3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfSystemprogramming3"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="350" Width="520">
+    <Grid>
+        <StackPanel Margin="10">
+            <Button Content="Запустить поток с прогресс-баром" Click="StartProgressBarThread_Click" Margin="5"/>
+            <Button Content="Запустить поток с высоким приоритетом" Click="StartHighPriorityThread_Click" Margin="5"/>
+            <Button Content="Обновить UI без Dispatcher" Click="TryUpdateWithoutDispatcher_Click" Margin="5"/>
+            <ProgressBar x:Name="ProgressBarProgress" Minimum="0" Maximum="100" Margin="5"/>
+            <TextBlock x:Name="txtCurrentPriority" FontWeight="Bold" Margin="5"/>
+            <TextBlock x:Name="txtDebugInfo" FontSize="12" Margin="5"/>
+        </StackPanel>
+    </Grid>
+</Window>
